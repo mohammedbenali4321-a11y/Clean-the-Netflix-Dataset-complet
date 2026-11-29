@@ -176,4 +176,5 @@ If you have feedback or suggestions, feel free to **connect** or open an **issue
 ## Connect
 
 * **LinkeDin**  : (Mohamed BEN ALI)[https://www.linkedin.com/in/mohamed-ben-ali-m]
-* **Roadmap** : (Mohamed BEN ALI)[https://roadmap.sh/u/benalimohamed]
+* **Roadmap**   : (Mohamed BEN ALI)[https://roadmap.sh/u/benalimohamed]
+* **Kaggle**    : (mbaitri)[https://www.kaggle.com/mbaitri]
